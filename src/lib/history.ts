@@ -1,4 +1,4 @@
-import type { HistoryEntry, ScanReport } from "./types";
+import type { HistoryEntry, ScanReport } from "./types.ts";
 
 const KEY = "wolf-defender.history.v1";
 const LIMIT = 80;

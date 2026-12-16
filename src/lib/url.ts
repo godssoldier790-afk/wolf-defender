@@ -1,5 +1,5 @@
-import type { UrlParts } from "./types";
-import { isBlockedScheme, isIpLiteral, schemeOf } from "./ssrf";
+import type { UrlParts } from "./types.ts";
+import { isBlockedScheme, isIpLiteral, schemeOf } from "./ssrf.ts";
 
 const MULTI_TLDS = new Set(["co.uk", "org.uk", "ac.uk", "gov.uk", "com.au", "net.au", "co.jp", "com.br", "co.in"]);
 
