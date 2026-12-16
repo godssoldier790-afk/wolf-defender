@@ -1,4 +1,4 @@
-import type { IntelHit } from "./types";
+import type { IntelHit } from "./types.ts";
 
 const PHISHING_HOSTS = new Set(["paypa1.com", "paypal.com.secure-login.tk", "secure-login.tk"]);
 
